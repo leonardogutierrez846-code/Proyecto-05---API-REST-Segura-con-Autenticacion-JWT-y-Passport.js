@@ -1,3 +1,4 @@
+// Generacion de token JWT
 const bcrypt = require("bcryptjs");
 const jwt = require("jsonwebtoken");
 
